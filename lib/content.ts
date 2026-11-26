@@ -15,7 +15,7 @@ export const GITHUB = "https://github.com/Jader-Moura-Lattarulo";
 export const LINKEDIN = "https://www.linkedin.com/in/dev-jader/";
 export const CV_PDF = "/cv/jader-moura-lattarulo-cv.pdf";
 export const ORBITEK = "https://orbiteksolutions.com.br";
-export const SOURCE_REPO = "https://github.com/Jader-Moura-Lattarulo/portfolio";
+export const SOURCE_REPO = "https://github.com/Jader-Moura-Lattarulo/jader-portfolio";
 
 export type Vinculo = "bf" | "freela" | "pessoal";
 
