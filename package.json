@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "preview": "php -S localhost:8090 -t out scripts/servidor-local.php",
     "lint": "eslint"
   },
   "dependencies": {

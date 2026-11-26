@@ -41,7 +41,13 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
       canonical: `/${lang}/`,
       languages: { "pt-BR": "/pt/", en: "/en/", "x-default": "/pt/" },
     },
-    icons: { icon: "/img/avatar-192.png", apple: "/img/avatar-192.png" },
+    icons: {
+      icon: [
+        { url: "/favicon.svg", type: "image/svg+xml" },
+        { url: "/favicon.ico", sizes: "16x16 32x32 48x48" },
+      ],
+      apple: "/apple-touch-icon.png",
+    },
     openGraph: {
       type: "profile",
       url: `/${lang}/`,

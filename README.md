@@ -33,8 +33,13 @@ O formulário depende de PHP. Para testar o site completo:
 
 ```bash
 npm run build
-php -S localhost:8090 -t out   # http://localhost:8090/
+npm run preview      # http://localhost:8090/
 ```
+
+`preview` usa `scripts/servidor-local.php`, que serve os vídeos em partes (Range),
+como o Apache faz em produção. Sem ele o servidor embutido do PHP trava os vídeos.
+Pare o `preview` antes de rodar outro build, senão o Windows bloqueia a pasta `out/`.
+
 
 ## Publicar
 
