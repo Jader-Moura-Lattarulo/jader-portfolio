@@ -214,16 +214,32 @@ export const projects: Project[] = [
     slug: "athlo",
     name: "Athlo",
     vinculo: "pessoal",
+    video: true,
     kind: {
-      pt: "App de treinos que funciona offline",
-      en: "Offline-first workout app",
+      pt: "App de treinos para aluno e professor",
+      en: "Workout app for students and coaches",
     },
     summary: {
-      pt: "Fichas personalizadas, séries, cronômetro de descanso e cargas por exercício. Funciona sem internet e sincroniza com a API quando a conexão volta. Cadastro por convite e versão Android.",
-      en: "Custom workout plans, sets, rest timer and loads per exercise. Works without internet and syncs with the API when the connection returns. Invite-only sign-up and an Android version.",
+      pt: "O aluno segue as fichas no celular: animação de cada exercício, carga por série, descanso cronometrado e evolução de carga e peso. Funciona sem internet e sincroniza com a API quando a conexão volta. O professor monta as fichas e acompanha cada aluno vinculado.",
+      en: "Students follow their plans on the phone: an animation for each exercise, load per set, a rest timer and load and weight progress. Works without internet and syncs with the API when the connection returns. Coaches build the plans and follow each linked student.",
     },
-    highlights: { pt: [], en: [] },
-    stack: ["JavaScript", "PHP 8", "Capacitor", "MySQL"],
+    highlights: {
+      pt: [
+        "Vínculo por código: o professor monta fichas que o aluno não pode alterar",
+        "CREF verificado pela administração, com revalidação e auditoria",
+        "APK Android com aviso de descanso e atualização sem reinstalar",
+      ],
+      en: [
+        "Code-based linking: coaches build plans that students can't change",
+        "Coach registration (CREF) checked by admins, with revalidation and an audit log",
+        "Android APK with rest alerts and updates without reinstalling",
+      ],
+    },
+    stack: ["JavaScript", "PHP 8", "MySQL", "PWA", "Service Worker", "Capacitor"],
+    note: {
+      pt: "Demonstração com uma conta fictícia e dados de exemplo.",
+      en: "Recorded with a fictitious account and sample data.",
+    },
   },
 ];
 

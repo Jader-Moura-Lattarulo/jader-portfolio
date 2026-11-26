@@ -3,7 +3,7 @@ Músicas dos vídeos de demonstração
 Todas sob licença CC0 1.0 (domínio público), conforme indicado na página de cada faixa em 05/11/2026.
 A atribuição não é exigida pela licença; fica registrada aqui como crédito.
 
-monpaineis.mp4
+monpaineis.mp4 e athlo.mp4
   Faixa: Quickie Trix
   Autor: iamoneabe
   Fonte: https://opengameart.org/content/quickie-trix
@@ -20,5 +20,5 @@ central-sogamax.mp4 e cosesan.mp4
 
 Licença: https://creativecommons.org/publicdomain/zero/1.0/
 
-Monpainéis, ProfAssist+ e Central Sogamax usam dados fictícios.
+Monpainéis, ProfAssist+, Central Sogamax e Athlo usam dados fictícios.
 Cosesan foi gravado no banco de testes informado pelo responsável, com nomes e e-mails ocultados.
