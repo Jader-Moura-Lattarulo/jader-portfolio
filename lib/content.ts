@@ -35,6 +35,8 @@ export type Project = {
   stack: string[];
   video?: boolean;
   note?: T;
+  /** Endereço público do app, quando está no ar */
+  url?: string;
 };
 
 export const projects: Project[] = [
@@ -236,6 +238,38 @@ export const projects: Project[] = [
       ],
     },
     stack: ["JavaScript", "PHP 8", "MySQL", "PWA", "Service Worker", "Capacitor"],
+    note: {
+      pt: "Demonstração com uma conta fictícia e dados de exemplo.",
+      en: "Recorded with a fictitious account and sample data.",
+    },
+  },
+  {
+    slug: "respira",
+    name: "Respira",
+    vinculo: "pessoal",
+    video: true,
+    url: "https://respira.orbiteksolutions.com.br",
+    kind: {
+      pt: "App de exercícios de respiração guiados",
+      en: "Guided breathing exercise app",
+    },
+    summary: {
+      pt: "Um disco cresce e diminui no ritmo da respiração, com sinais sonoros e voz em português. A pessoa escolhe um padrão pronto ou cria o seu, segue um plano de progressão e acompanha sequência de dias e histórico. Gratuito, no ar e mantido por doações via Pix.",
+      en: "A disc grows and shrinks with the breath, guided by sound cues and a Portuguese voice. Users pick a ready-made pattern or build their own, follow a progression plan and track their streak and history. Free, live and funded by Pix donations.",
+    },
+    highlights: {
+      pt: [
+        "Motor de respiração e sons sintetizados na hora com Web Audio",
+        "Mini-player: o exercício continua enquanto a pessoa navega pelo app",
+        "Técnica Wim-Hof com rodadas, retenção livre ou guiada e registro das retenções",
+      ],
+      en: [
+        "Breathing engine with sounds synthesized on the fly through Web Audio",
+        "Mini-player: the exercise keeps running while users move around the app",
+        "Wim Hof technique with rounds, free or guided holds and a log of each hold",
+      ],
+    },
+    stack: ["Laravel 12", "Inertia", "React 19", "TypeScript", "Tailwind CSS", "Web Audio", "MySQL"],
     note: {
       pt: "Demonstração com uma conta fictícia e dados de exemplo.",
       en: "Recorded with a fictitious account and sample data.",
@@ -449,6 +483,7 @@ export const ui = {
     filterLabel: "Filtrar projetos",
     filterAll: "Todos",
     watch: "Assistir demonstração",
+    openApp: "Abrir o app",
     close: "Fechar",
     videoFallback: "Seu navegador não reproduz este vídeo.",
     moreProjects: "Outros projetos",
@@ -515,6 +550,7 @@ export const ui = {
     filterLabel: "Filter projects",
     filterAll: "All",
     watch: "Watch demo",
+    openApp: "Open the app",
     close: "Close",
     videoFallback: "Your browser can't play this video.",
     moreProjects: "More projects",

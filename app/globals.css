@@ -642,6 +642,12 @@ img {
   margin-bottom: 1.5rem;
 }
 
+.feat-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
 .others-title {
   font-size: 1.5rem;
   margin: clamp(4rem, 9vw, 6rem) 0 2rem;

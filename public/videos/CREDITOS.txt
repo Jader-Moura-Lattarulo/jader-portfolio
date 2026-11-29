@@ -18,7 +18,10 @@ central-sogamax.mp4 e cosesan.mp4
   Autor: omfgdude
   Fonte: https://opengameart.org/content/lofi-again
 
-Licença: https://creativecommons.org/publicdomain/zero/1.0/
+respira.mp4
+  Trilha ambiente gerada com o ffmpeg (síntese de ondas senoidais), sem música de terceiros.
 
-Monpainéis, ProfAssist+, Central Sogamax e Athlo usam dados fictícios.
+Licença (demais faixas): https://creativecommons.org/publicdomain/zero/1.0/
+
+Monpainéis, ProfAssist+, Central Sogamax, Athlo e Respira usam dados fictícios.
 Cosesan foi gravado no banco de testes informado pelo responsável, com nomes e e-mails ocultados.

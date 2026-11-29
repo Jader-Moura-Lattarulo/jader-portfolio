@@ -82,9 +82,16 @@ export default function Projects({ lang, t, projects }: { lang: Lang; t: UI; pro
                   ))}
                 </ul>
                 <p className="stack-line">{p.stack.join(", ")}</p>
-                <button type="button" className="btn btn-ghost" onClick={() => watch(p)}>
-                  {t.watch}
-                </button>
+                <div className="feat-actions">
+                  <button type="button" className="btn btn-ghost" onClick={() => watch(p)}>
+                    {t.watch}
+                  </button>
+                  {p.url ? (
+                    <a className="btn" href={p.url} target="_blank" rel="noopener noreferrer">
+                      {t.openApp} <span aria-hidden="true">↗</span>
+                    </a>
+                  ) : null}
+                </div>
               </div>
             </li>
           ))}
@@ -104,6 +111,11 @@ export default function Projects({ lang, t, projects }: { lang: Lang; t: UI; pro
                 <p className="feat-kind">{p.kind[lang]}</p>
                 <p>{p.summary[lang]}</p>
                 <p className="stack-line">{p.stack.join(", ")}</p>
+                {p.url ? (
+                  <a className="btn btn-ghost btn-small" href={p.url} target="_blank" rel="noopener noreferrer">
+                    {t.openApp} <span aria-hidden="true">↗</span>
+                  </a>
+                ) : null}
               </li>
             ))}
           </ul>
