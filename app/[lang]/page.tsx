@@ -237,6 +237,12 @@ export default async function Page({ params }: PageProps<"/[lang]">) {
                   </a>
                 </li>
                 <li>
+                  <span>{t.customProjects}</span>
+                  <a href={ORBITEK} target="_blank" rel="noopener noreferrer">
+                    orbiteksolutions.com.br
+                  </a>
+                </li>
+                <li>
                   <span>{lang === "pt" ? "Currículo" : "Résumé"}</span>
                   <a href={CV_PDF} download>
                     {t.cv}
@@ -254,9 +260,8 @@ export default async function Page({ params }: PageProps<"/[lang]">) {
           <p>
             {t.footer}{" "}
             <a href={ORBITEK} target="_blank" rel="noopener noreferrer">
-              Orbitek
+              orbiteksolutions.com.br
             </a>
-            .
           </p>
           <p>
             <a href={SOURCE_REPO} target="_blank" rel="noopener noreferrer">

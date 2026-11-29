@@ -477,7 +477,8 @@ export const ui = {
       fail: "Não foi possível enviar agora. Escreva direto para",
     },
     channels: "Outros canais",
-    footer: "Também atendo projetos sob medida pela",
+    customProjects: "Projetos sob medida",
+    footer: "Também desenvolvo sistemas sob medida:",
     source: "Código deste site",
   },
   en: {
@@ -541,7 +542,8 @@ export const ui = {
       fail: "The message couldn't be sent right now. Write directly to",
     },
     channels: "Other channels",
-    footer: "I also take custom software projects through",
+    customProjects: "Custom projects",
+    footer: "I also build custom software:",
     source: "Source code of this site",
   },
 };
